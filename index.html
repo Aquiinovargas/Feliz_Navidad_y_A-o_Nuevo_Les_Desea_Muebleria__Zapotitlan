@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Felices Fiestas - Mueblería Zapotitlán</title>
+<meta name="claude:search" content="Tarjeta animada de Navidad y Año Nuevo de la Mueblería Zapotitlán. Guirnalda de luces, esferas, escena nevada, fuegos artificiales que forman letras, arbolito, desfile de Santa y Reyes Magos, cuenta regresiva, deseos y villancico al tocar la pantalla.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Lobster&family=Nunito:wght@500;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<audio id="cancion" loop preload="auto" src="assets/audio/villancico.mp3"></audio>
+<canvas id="fx"></canvas>
+<div class="guirnalda"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+<div class="esferas" aria-hidden="true"><span>🔔</span><span>❄️</span><span>🎁</span><span>🌟</span><span>🧦</span><span>🔔</span></div>
+<p id="aviso">✨🎶 Toca la pantalla 🎶✨</p>
+<img class="cartel" src="assets/img/navidad-01.webp" alt="Mueblería Zapotitlán les desea Feliz Navidad y próspero Año Nuevo">
+<div class="portada"><canvas id="letras" role="img" aria-label="Mueblería Zapotitlán les desea feliz Navidad y próspero Año Nuevo"></canvas></div>
+<section>
+  <h1>La Mueblería Zapotitlán les desea ¡Feliz Navidad y próspero Año Nuevo!</h1>
+</section>
+<img class="cartel" src="assets/img/navidad-02.webp" alt="Santa junto al árbol de Navidad con regalos">
+<section>
+  <h2>Siguiendo la estrella de Belén</h2>
+  <img class="foto flota" src="assets/img/navidad-03.webp" alt="Los tres Reyes Magos en camellos siguiendo la estrella">
+</section>
+<section>
+  <img class="foto rebota" src="assets/img/navidad-04.webp" alt="Santa con muñecos de nieve junto al árbol, Merry Christmas">
+</section>
+
+<section>
+  <h2>🎁 Elige tu regalo</h2>
+  <p>Toca una caja y descubre tu mensaje navideño</p>
+  <div class="cajas" id="cajas"></div>
+  <p id="marcador"></p>
+  <button id="otra" hidden>🔄 Jugar otra vez</button>
+</section>
+<section>
+  <h2>¡Decora el árbol!</h2>
+  <p>Toca el árbol para colgar esferas y toca los regalos para abrirlos 🎁</p>
+  <canvas id="juego" aria-label="Árbol de Navidad interactivo"></canvas>
+</section>
+<section class="nota">
+  <p><strong>Estimados clientes:</strong></p>
+  <p>Gracias por su confianza y preferencia durante todo el año. Ha sido un gusto acompañarlos en cada proyecto y en cada mejora de su hogar.</p>
+  <p>Que esta Navidad llene sus casas de paz, amor y alegría, y que el Año Nuevo venga con salud, trabajo y mucha prosperidad.</p>
+</section>
+<section>
+  <h2 id="titulo">Faltan para Navidad</h2>
+  <div class="reloj">
+    <div><b id="d">0</b>días</div>
+    <div><b id="h">0</b>horas</div>
+    <div><b id="m">0</b>min</div>
+    <div><b id="s">0</b>seg</div>
+  </div>
+</section>
+<section>
+  <h2>Nuestros deseos para ustedes</h2>
+  <div class="deseos">
+    <p>❤️<br>Amor en familia</p>
+    <p>💪<br>Mucha salud</p>
+    <p>🛠️<br>Trabajo y éxito</p>
+    <p>🕊️<br>Paz en el hogar</p>
+  </div>
+  <h2>¡Felices fiestas!</h2>
+  <button id="compartir">📲 Compartir esta tarjeta</button>
+</section>
+<div class="desfile"><span>⭐ 🤴🐪 🤴🐫 🤴🐪</span></div>
+<script src="js/script.js" defer></script>
+</body>
+</html>
